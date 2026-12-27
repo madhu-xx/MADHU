@@ -1,0 +1,255 @@
+/* CSS VARIABLES */
+:root {
+    --deep-teal: #064E4A;
+    --cream: #F5EEDC;
+    --teal-accent: #0B7168;
+    --soft-cream: #E8DFC9;
+    --white: #FFFFFF;
+}
+
+/* COMMON STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--cream);
+    color: var(--deep-teal);
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--deep-teal);
+    padding: 16px;
+}
+
+.navbar-brand {
+    color: var(--cream);
+    font-size: 25px;
+}
+
+.nav-link {
+    color: var(--cream) !important;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #B8DAD0 !important;
+}
+
+/* HERO SECTION */
+.hero {
+    background: var(--soft-cream);
+    padding: 100px 20px;
+    animation: fadeIn 1.2s ease;
+}
+
+.hero h1 {
+    font-size: 45px;
+    font-weight: bold;
+    color: var(--deep-teal);
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+/* BUTTON */
+.main-btn {
+    background: var(--deep-teal);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: var(--teal-accent);
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* CAROUSEL */
+.carousel-content {
+    background: var(--deep-teal);
+    color: var(--cream);
+    text-align: center;
+    padding: 55px 20px;
+    min-height: 190px;
+}
+
+.carousel-content h3 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* SECTION TITLE */
+.section-title {
+    color: var(--deep-teal);
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+/* CSS GRID */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* FEATURE CARDS */
+.feature-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 15px #064E4A15;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px #064E4A25;
+}
+
+/* ABOUT SECTION */
+.about-card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #064E4A15;
+}
+
+/* PAGE BANNER */
+.page-banner {
+    background: var(--soft-cream);
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* FEEDBACK SECTION */
+.feedback-section {
+    padding: 60px 15px;
+}
+
+.feedback-card {
+    background: white;
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #064E4A20;
+}
+
+.feedback-card h2 {
+    color: var(--deep-teal);
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.feedback-card label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.feedback-card input,
+.feedback-card select,
+.feedback-card textarea {
+    border: 1px solid #B8CFC6;
+    padding: 11px;
+}
+
+/* INPUT FOCUS */
+.feedback-card input:focus,
+.feedback-card select:focus,
+.feedback-card textarea:focus {
+    border-color: var(--teal-accent);
+    box-shadow: 0 0 5px #0B716855;
+}
+
+/* RECENT FEEDBACK */
+.feedback-item {
+    background: white;
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #064E4A15;
+    overflow-wrap: anywhere;
+}
+
+.feedback-item h4 {
+    color: var(--deep-teal);
+}
+
+/* FOOTER */
+footer {
+    background: var(--deep-teal);
+    color: var(--cream);
+    text-align: center;
+    padding: 22px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    .feedback-card {
+        padding: 22px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+}
